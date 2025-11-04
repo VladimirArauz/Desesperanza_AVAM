@@ -1,0 +1,8 @@
+body { font-family: 'Segoe UI', Roboto, Arial, sans-serif; }
+.bread { border:1px solid #e9ecef; padding:8px; margin:8px; display:inline-block; vertical-align:top; width:100% }
+.bread img { max-width:100%; height:auto; }
+.carousel { display:flex; gap:8px; overflow:auto; padding:8px; }
+.carousel-item { min-width:220px; border:1px solid #e9ecef; padding:8px; background:#fff; }
+/* layout tweaks to integrate with Bootstrap */
+.container .bread-row { margin-top: 8px; }
+.table-responsive { box-shadow: none; }

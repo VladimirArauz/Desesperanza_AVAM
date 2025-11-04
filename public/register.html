@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Crear Cuenta - Panadería</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <script defer src="/js/main.js"></script>
+  </head>
+  <body class="bg-light">
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark shadow-sm">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="/">
+          <i class="bi bi-shop"></i> Panadería Artesanal
+        </a>
+        <a href="/" class="btn btn-outline-light btn-sm">
+          <i class="bi bi-arrow-left"></i> Volver
+        </a>
+      </div>
+    </nav>
+
+    <main class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-6 col-lg-5">
+          <!-- Card de registro -->
+          <div class="card shadow border-0">
+            <div class="card-body p-5">
+              <div class="text-center mb-4">
+                <div class="bg-primary bg-opacity-10 rounded-circle d-inline-flex p-3 mb-3">
+                  <i class="bi bi-person-plus-fill text-primary" style="font-size: 3rem;"></i>
+                </div>
+                <h3 class="fw-bold">Crear Cuenta Nueva</h3>
+                <p class="text-muted">Únete a nuestra comunidad panaderil</p>
+              </div>
+
+              <form id="register-form">
+                <div class="mb-4">
+                  <label class="form-label fw-bold">
+                    <i class="bi bi-person"></i> Nombre completo
+                  </label>
+                  <input class="form-control form-control-lg" name="name" placeholder="Juan Pérez" required>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label fw-bold">
+                    <i class="bi bi-envelope"></i> Correo electrónico
+                  </label>
+                  <input class="form-control form-control-lg" type="email" name="email" placeholder="tu@email.com" required>
+                </div>
+
+                <div class="mb-4">
+                  <label class="form-label fw-bold">
+                    <i class="bi bi-lock"></i> Contraseña
+                  </label>
+                  <input class="form-control form-control-lg" type="password" name="password" placeholder="••••••••" required>
+                  <small class="text-muted">Mínimo 6 caracteres</small>
+                </div>
+
+                <div class="mb-4 form-check">
+                  <input class="form-check-input" type="checkbox" id="terms" required>
+                  <label class="form-check-label" for="terms">
+                    Acepto los <a href="#" class="text-decoration-none">términos y condiciones</a>
+                  </label>
+                </div>
+
+                <div class="d-grid gap-2">
+                  <button class="btn btn-success btn-lg" type="submit">
+                    <i class="bi bi-check-circle"></i> Crear mi cuenta
+                  </button>
+                </div>
+              </form>
+
+              <hr class="my-4">
+
+              <div class="text-center">
+                <p class="mb-0 text-muted">¿Ya tienes cuenta?</p>
+                <a href="/login.html" class="btn btn-outline-primary mt-2">
+                  <i class="bi bi-box-arrow-in-right"></i> Iniciar sesión
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Beneficios -->
+          <div class="mt-4">
+            <div class="card border-0 shadow-sm">
+              <div class="card-body">
+                <h6 class="fw-bold mb-3">Beneficios de crear una cuenta:</h6>
+                <ul class="list-unstyled mb-0">
+                  <li class="mb-2">
+                    <i class="bi bi-check-circle-fill text-success"></i> Acceso rápido al carrito
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check-circle-fill text-success"></i> Historial de pedidos
+                  </li>
+                  <li class="mb-2">
+                    <i class="bi bi-check-circle-fill text-success"></i> Ofertas exclusivas
+                  </li>
+                  <li>
+                    <i class="bi bi-check-circle-fill text-success"></i> Notificaciones de nuevos productos
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
